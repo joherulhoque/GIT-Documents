@@ -74,4 +74,4 @@ or git add . && git commit -m "Message"
 26.  : colon problem when git log see then : can't exit - solution - :q 
 27.  git branch -m master main - Master to main branch change
 28.  git config --global alias.s "status" - git change command shortcat.
-29. 
+29.  test
